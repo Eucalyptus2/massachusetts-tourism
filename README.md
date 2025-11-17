@@ -5,8 +5,9 @@ A responsive, multi-page website showcasing Massachusetts travel destinations.
 
 ## Tech Stack
 * HTML5
-* CSS3 (Flexbox & Grid)
+* CSS3 (Flexbox)
 * Basic JavaScript for form validation
 
 ## Status
 Completed as a front-end development student project.
+
